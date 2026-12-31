@@ -1,0 +1,26 @@
+{
+  "name": "Centre Culturel Polyvalent Mbolo",
+  "city": "Sangmélima",
+  "address": "À côté de la Paroisse Saint Rosaire d’Akon, Sangmélima, Région du Sud, Cameroun",
+  "phones": [
+    "697405740",
+    "673600500"
+  ],
+  "whatsapp": "237697405740",
+  "email": "centreculturelpolyvalentmbolo@gmail.com",
+  "hours": {
+    "weekdays": "Lundi–vendredi : 08h00–16h00",
+    "saturday": "Samedi : 07h00–12h00",
+    "sunday": "Dimanche : fermé"
+  },
+  "socials": {
+    "facebook": "https://www.facebook.com/share/1GEA7mA4cR/",
+    "tiktok": "https://www.tiktok.com/@centrembolo?_r=1&_t=ZS-9CJmIFNno38"
+  },
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "timezone": "Africa/Douala",
+  "note": "Renseigner les URL officielles Facebook et TikTok, puis remplacer l’adresse e-mail après création de la boîte professionnelle."
+}

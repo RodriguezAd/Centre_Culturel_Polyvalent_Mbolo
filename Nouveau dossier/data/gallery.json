@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Le Centre Mbolo",
+    "title_en": "Le Centre Mbolo",
+    "image": "images/centre.webp",
+    "category": "Espaces"
+  },
+  {
+    "title": "L’espace vert",
+    "title_en": "L’espace vert",
+    "image": "images/espace-vert.webp",
+    "category": "Espaces"
+  },
+  {
+    "title": "La salle polyvalente",
+    "title_en": "La salle polyvalente",
+    "image": "images/salle-polyvalente.webp",
+    "category": "Espaces"
+  },
+  {
+    "title": "La bibliothèque",
+    "title_en": "La bibliothèque",
+    "image": "images/bibliotheque.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Activités culturelles",
+    "title_en": "Activités culturelles",
+    "image": "images/culture.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Danse et expression artistique",
+    "title_en": "Danse et expression artistique",
+    "image": "images/danse.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Musique",
+    "title_en": "Musique",
+    "image": "images/musique.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "La culture en images",
+    "title_en": "La culture en images",
+    "image": "images/actualite-culture.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Art et engagement social",
+    "title_en": "Art et engagement social",
+    "image": "images/art-social.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Activités sportives",
+    "title_en": "Activités sportives",
+    "image": "images/sport.webp",
+    "category": "Sport"
+  },
+  {
+    "title": "Le stade",
+    "title_en": "Le stade",
+    "image": "images/stade.webp",
+    "category": "Sport"
+  },
+  {
+    "title": "Le sport au Centre",
+    "title_en": "Le sport au Centre",
+    "image": "images/actualite-sport.webp",
+    "category": "Sport"
+  },
+  {
+    "title": "Espace restauration",
+    "title_en": "Espace restauration",
+    "image": "images/restaurant.webp",
+    "category": "Espaces"
+  },
+  {
+    "title": "Espace de loisirs",
+    "title_en": "Espace de loisirs",
+    "image": "images/manège.webp",
+    "category": "Loisirs"
+  },
+  {
+    "title": "Langues et transmission",
+    "title_en": "Langues et transmission",
+    "image": "images/langues.webp",
+    "category": "Culture"
+  },
+  {
+    "title": "Événements du Centre",
+    "title_en": "Événements du Centre",
+    "image": "images/actualite-evenement.webp",
+    "category": "Événements"
+  }
+]

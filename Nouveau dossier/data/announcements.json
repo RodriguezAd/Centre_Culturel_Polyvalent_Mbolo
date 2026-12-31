@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Bienvenue au Centre Culturel Polyvalent Mbolo — découvrez nos activités et prochains rendez-vous.",
+    "title_en": "Welcome to Mbolo Cultural Centre — discover our activities and upcoming events.",
+    "active": false,
+    "url": "#evenements"
+  },
+  {
+    "title": "BIENTÔT LE WI-FI AU CENTRE MBOLO ! RESTEZ CONNECTÉS ET PROFITEZ D'UN CADRE TOUJOURS PLUS ACCUEILLANT.",
+    "title_en": "WI-FI COMING SOON TO MBOLO CENTRE! STAY CONNECTED AND ENJOY AN EVEN MORE WELCOMING ENVIRONMENT.",
+    "active": true,
+    "url": "#evenements"
+  },
+  {
+    "title": "FORMATION PRATIQUE EN JANVIER 2027 AU CENTRE MBOLO : SAVONNERIE, CRÉATION DE BIJOUX ET ACCESSOIRES EN PERLES ET BIEN PLUS ENCORE !",
+    "title_en": "PRACTICAL TRAINING IN JANUARY 2027 AT MBOLO CENTRE: SOAP MAKING, BEAD JEWELLERY AND ACCESSORIES, AND MUCH MORE!",
+    "active": true,
+    "url": "#evenements"
+  }
+]
